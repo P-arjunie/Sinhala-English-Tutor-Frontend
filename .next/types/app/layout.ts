@@ -1,4 +1,4 @@
-// File: D:\Pasindi\projects\Sinhala-English-Tutor-Agent-\web\app\layout.tsx
+// File: D:\Pasindi\projects\Sinhala-English-Tutor-Frontend\app\layout.tsx
 import * as entry from '../../../app/layout.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 

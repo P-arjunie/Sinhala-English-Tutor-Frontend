@@ -1,4 +1,4 @@
-// File: D:\Pasindi\projects\Sinhala-English-Tutor-Agent-\web\app\mcq\page.tsx
+// File: D:\Pasindi\projects\Sinhala-English-Tutor-Frontend\app\mcq\page.tsx
 import * as entry from '../../../../app/mcq/page.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 
