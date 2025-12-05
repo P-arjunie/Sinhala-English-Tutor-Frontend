@@ -48,6 +48,7 @@ export default function MCQPage() {
   const [storyLoading, setStoryLoading] = useState(false);
   const [storyError, setStoryError] = useState<string>("");
   const router = useRouter();
+  const searchParams = useSearchParams();
 
   const fetchMCQ = async (simpleOverride?: boolean) => {
     setLoading(true);
@@ -66,7 +67,6 @@ export default function MCQPage() {
     }
   };
 
-  const searchParams = useSearchParams();
   useEffect(() => {
     const kid = (searchParams?.get('kid') || '').toLowerCase();
     const wantKid = kid === '1' || kid === 'true' || kid === 'yes';
